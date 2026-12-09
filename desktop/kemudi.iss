@@ -18,7 +18,7 @@
 #endif
 
 [Setup]
-AppId={{E81247BA-698B-569E-A6DE-E1E1C366EEFB}
+AppId={{CF7209F0-EF68-565E-9ABF-A7E64603FCD3}
 AppName=kemudi
 AppVersion={#AppVersion}
 AppVerName=kemudi {#AppVersion}
